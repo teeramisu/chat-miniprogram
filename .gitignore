@@ -1,0 +1,20 @@
+# Python
+backend/venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+
+# Node
+node_modules/
+
+# Env / secrets
+.env
+.env.*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+
+# WeChat 开发者工具本机私有配置（可选不提交）
+project.private.config.json

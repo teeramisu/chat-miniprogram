@@ -1,0 +1,17 @@
+[Unit]
+Description=Lobby Chat FastAPI (uvicorn)
+After=network.target
+
+[Service]
+Type=simple
+# 按实际用户与路径修改（也可用 www-data，并 chown 项目目录）
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/opt/chat-miniprogram/backend
+Environment="PATH=/opt/chat-miniprogram/backend/venv/bin"
+ExecStart=/opt/chat-miniprogram/backend/venv/bin/uvicorn main:app --host 127.0.0.1 --port 8000 --workers 1
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
