@@ -52,4 +52,4 @@ description: >-
 
 ## 更细的进展与时间线
 
-见同目录 [reference.md](reference.md)。
+见 [memory/reference.md](../../memory/reference.md)。

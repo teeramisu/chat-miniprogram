@@ -2,8 +2,9 @@
 
 更完整的架构说明、文件索引与时间线见：
 
-- `.cursor/skills/chat-miniprogram/SKILL.md`
-- `.cursor/skills/chat-miniprogram/reference.md`
+- `skills/chat-miniprogram/SKILL.md`
+- `memory/reference.md`
+- `memory/project-context.md`
 
 ## 一句话
 

@@ -12,6 +12,7 @@
 4. **仓库**：命名 **`chat-miniprogram`**；`.gitignore`；Git 用户 **teeramisu** / **eqzhjx@163.com**。
 5. **网络与 Git**：本机曾无法直连 `github.com:443`；配置 **SSH**（`id_ed25519_github`）、`~/.ssh/config` 使用 **ssh.github.com:443**；推送成功，`main` 跟踪 `origin/main`。
 6. **运维备忘**：ECS 路径示例 `/opt/chat-miniprogram/backend`（与 systemd 示例一致）。
+7. **文档布局**：项目说明在 `skills/chat-miniprogram/SKILL.md`，进展与本文件在 `memory/`。
 
 ## 架构简图（逻辑）
 
